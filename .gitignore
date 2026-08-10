@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 认证与运行状态一律不入库 —— 它们存在 %LOCALAPPDATA%\youtube-download-skill\，
+# 这里再挡一道，防止有人把 cookies 拷进仓库目录后误提交。
+cookies.txt
+cookies.master.txt
+*.cookies
+archive.txt
